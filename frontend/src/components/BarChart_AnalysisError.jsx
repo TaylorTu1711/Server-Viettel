@@ -10,6 +10,8 @@ import {
   Title,
   Tooltip,
   Legend,
+  BarController,
+  LineController,
 } from 'chart.js';
 
 ChartJS.register(
@@ -20,6 +22,8 @@ ChartJS.register(
   Tooltip,
   Legend,
   zoomPlugin,
+  BarController,
+  LineController,
   ChartDataLabels,
 );
 
